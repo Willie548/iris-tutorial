@@ -4,6 +4,8 @@ author = 'Willie Wu'
 release = '0.1'
 html_title = "IRIS"
 html_show_sourcelink = False
+html_show_sphinx = False
+html_show_copyright = True
 
 extensions = [
     'myst_parser',

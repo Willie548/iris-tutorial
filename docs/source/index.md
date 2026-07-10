@@ -13,20 +13,12 @@ Developed by the **Enfield Lab at BC Cancer Research Institute**, IRIS connects 
 
 ## Highlights
 
-::::{tab-set}
-:::{tab-item} Multi-Sample Grid
-![Multi-Sample Comparison Grid](_static/gallery_multisample.png)
-*Automated alignment and synchronized camera control for cohort-level tissue comparisons.*
-:::
-:::{tab-item} Spatial Neighborhoods
-![Cellular Neighborhood Extraction](_static/gallery_neighborhoods.png)
-*Real-time extraction of K-Means and Leiden-based spatial niches overlaid on physical tissue.*
-:::
-:::{tab-item} Interactive Heatmaps
-![Pairwise Interactions](_static/gallery_interactions.png)
-*Monte Carlo simulated spatial proximity matrices denoting non-random cellular attractions.*
-:::
-::::
+> **DEMO**: Multiple TMA samples with channels/markers visualization
+![Multiple-Sample-Channel](_static/Multiple-Sample-Channel.png)
+> **DEMO**: Multiple TMA samples with cell phenotype overlay
+![Multiple-Sample-Cell-Phenotype-Overlay](_static/Multiple-Sample-Cell-Phenotype-Overlay.png)
+> **DEMO**: Multiple TMA samples with batch processing
+![Multiple-Sample-Bounds-Batch](_static/Multiple-Sample-Bounds-Batch.png)
 
 ## Documentation
 
