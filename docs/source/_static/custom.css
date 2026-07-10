@@ -1,0 +1,31 @@
+:root {
+  /* Change the primary brand color to a professional, scientific deep blue */
+  --color-brand-primary: #0F52BA; 
+  --color-brand-content: #003366;
+  
+  /* Use a highly legible, modern sans-serif font stack */
+  --font-stack: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-stack--monospace: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  
+  /* Sharpen code blocks */
+  --color-code-background: #F8F9FA;
+  --color-code-border: #E9ECEF;
+}
+
+/* Make headers slightly bolder for a structured, academic look */
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Add a subtle shadow and border to images to make UI screenshots pop */
+img {
+  border: 1px solid #E9ECEF;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Hide the "Made with Sphinx and Furo" text in the footer */
+.bottom-of-page .right-details {
+  display: none !important;
+}
